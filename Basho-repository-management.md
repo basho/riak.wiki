@@ -35,3 +35,7 @@ convention and implement our processes around that.
    + From this point forward, effectively all development will be bug fixes in the form of pull requests against the new branch
 * Each release candidate will be tagged on the release branch (`2.0-rc1`)
 * The production release will be tagged (`2.0.0`) and merged back to `develop` and `master` for tagging and shipment
+
+## Illustrated
+
+![Basho git repository process](images/git-reorg.png)
