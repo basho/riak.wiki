@@ -1,6 +1,4 @@
-## Basho repository management
-
-### Background
+## Background
 
 Most of Basho's GitHub repositories (including Riak) historically used
 the `master` branch for active development, with releases tagged from
@@ -15,7 +13,7 @@ In August of 2013, in preparation for the stabilization of Riak 2.0,
 we decided to standardize on the Riak CS branch naming
 convention and implement our processes around that.
 
-### Repository naming
+## Repository naming
 
 * All Basho repositories will have two or three primary branches:
     + `develop` - For active development via pull requests. This will
@@ -27,7 +25,7 @@ convention and implement our processes around that.
   prefix
     + E.g., `feature/jdb-thumbprint-recognition`
 
-### Release branches
+## Release branches
 
 * Each code freeze for a pre-release up to but not including the last freeze will result in a tag on `staging` (e.g., `2.0-pre1`)
    + Bug fixes during these code freezes will follow the normal process: pull requests against `develop`, then merged to `staging`
