@@ -5,12 +5,10 @@ regarding desired time features. These include:
 
 1. Allow users to enter
    [ISO 8601 time/date strings](http://www.w3.org/TR/NOTE-datetime)
-   (including timezones) in input and query via `riak-shell`.
+   (including timezones) in SQL (both input and query).
     * Dates will be converted to UNIX epoch for storage.
     * If a timezone is not supplied, a decision must be made: reject,
       assume UTC, or assume system default timezone.
-          * Complication: what if the system where `riak-shell` is
-            running has a different default timezone than Riak itself?
     * Leap seconds make queries much trickier since
       [the same UNIX timestamp occurs on two different days](https://en.wikipedia.org/wiki/Unix_time#Leap_seconds).
     * A failure by the operators to maintain updated system timezone
@@ -22,10 +20,9 @@ regarding desired time features. These include:
       table definition, or even specified as part of the query.
 4. Allow operators to specify alternative timezones as the default for a table.
     * Impacts quantum boundaries.
-    * Impacts output from `riak-shell` if timestamps are processed
-      into ISO 8601.
-    * Impacts default timezone on input and query dates parsed via
-      `riak-shell`.
+    * May impact output from `riak-shell` if timestamps are processed
+      into ISO 8601 and `riak-shell` has access to the table metadata.
+    * Probably impact default timezone on input and query date strings.
     * Would **not** impact storage: dates would still be stored as UTC.
     * A failure by the operators to maintain updated system timezone
       files would potentially result in unexpected behavior.
@@ -91,7 +88,7 @@ previously-defined task to expose table metadata to client libraries.
 
 ### User-facing features in rough priority/effort order
 
-* Allow users to enter ISO 8601 date/time strings in input and query via `riak-shell`.
+* Allow users to enter ISO 8601 date/time strings in SQL (input and query).
 * Display resulting timestamps in `riak-shell` as ISO 8601 format.
 * Allow users to use time operations in queries.
 
@@ -103,12 +100,9 @@ previously-defined task to expose table metadata to client libraries.
 
 ## Implementation notes
 
-We can limit system impact by performing timestamp translations
-directly in `riak-shell` instead of shipping them to Riak for
-processing (much as client libraries can do today), but that assumes
-`riak-shell` will have access to table metadata, should any
-exist. Also see the system default timezone complication referenced
-under task #1 at the top.
+Date parsing will have to take place in Riak, with associated
+performance impact. Applications should do their own translation to
+UNIX time whenever practical.
 
 Gordon has an
 [existing date parsing library](https://github.com/gordonguthrie/dh_date)
