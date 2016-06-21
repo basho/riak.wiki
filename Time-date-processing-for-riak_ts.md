@@ -35,6 +35,7 @@ regarding desired time features. These include:
     * Might, for simplicity, require an integer-based quantum function.
 7. Allow clients to determine any above table-specific time-related
    metadata for display purposes.
+8. Allow clients to set a session-specific time zone offset (see [Oracle](https://docs.oracle.com/cd/B19306_01/server.102/b14200/functions143.htm) for an illustration).
 
 Also, there's clearly a significant documentation task: we need to
 make certain the current assumptions and implications are captured for
@@ -90,7 +91,9 @@ previously-defined task to expose table metadata to client libraries.
 
 * Allow users to enter ISO 8601 date/time strings in SQL (input and query).
 * Display resulting timestamps in `riak-shell` as ISO 8601 format.
+* Allow clients to specify a session-specific time zone offset.
 * Allow users to use time operations in queries.
+
 
 ### Operator-facing features in rough priority/effort order
 
