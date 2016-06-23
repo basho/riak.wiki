@@ -36,6 +36,7 @@ regarding desired time features. These include:
 7. Allow clients to determine any above table-specific time-related
    metadata for display purposes.
 8. Allow clients to set a session-specific time zone offset (see [Oracle](https://docs.oracle.com/cd/B19306_01/server.102/b14200/functions143.htm) for an illustration).
+9. Implement `date` and `time` data types.
 
 Also, there's clearly a significant documentation task: we need to
 make certain the current assumptions and implications are captured for
@@ -93,6 +94,7 @@ previously-defined task to expose table metadata to client libraries.
 * Display resulting timestamps in `riak-shell` as ISO 8601 format.
 * Allow clients to specify a session-specific time zone offset.
 * Allow users to use time operations in queries.
+* Implement `date` and `time` data types.
 
 
 ### Operator-facing features in rough priority/effort order
@@ -110,3 +112,7 @@ UNIX time whenever practical.
 Gordon has an
 [existing date parsing library](https://github.com/gordonguthrie/dh_date)
 that handles some subset of the necessary changes.
+
+Adding new keywords is problematic because SQL queries and inserts may have to
+be modified with double quotes to escape column names after that point in time.
+`riak-shell` could issue warnings on future reserved words with planning.
