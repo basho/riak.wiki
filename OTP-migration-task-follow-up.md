@@ -8,5 +8,5 @@ Where:
 
 | dep | OTP 19 | OTP 20 | note |
 |-----|-----|-----|-----|
-| erlang_js | [No](https://travis-ci.org/antoinereyt/erlang_js/jobs/301329324) |   | |
-|riak-erlang-client|[Yes](https://travis-ci.org/basho/riak-erlang-client/builds/298716469?utm_source=github_status&utm_medium=notification)|[Yes](https://travis-ci.org/basho/riak-erlang-client/builds/298716469?utm_source=github_status&utm_medium=notification)| https://github.com/basho/riak-erlang-client/pull/367 | 
+| erlang_js | [Ok](https://travis-ci.org/antoinereyt/erlang_js/jobs/301329324) |   | |
+|riak-erlang-client|[Yes](https://travis-ci.org/basho/riak-erlang-client/builds/298716469?utm_source=github_status&utm_medium=notification)|[Ok](https://travis-ci.org/basho/riak-erlang-client/builds/298716469?utm_source=github_status&utm_medium=notification)| https://github.com/basho/riak-erlang-client/pull/367 | 
