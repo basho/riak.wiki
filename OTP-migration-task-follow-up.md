@@ -1,7 +1,7 @@
 # Deps
 
 In OTP 19 /OTP 20 columns, please indicate:
-* <branch with link> <status> <ci link>
+* `<branch with link>` `<status>` `<ci link>`
 
 Where:
 * status: OK (compile with no warnings) | WARN (compile with warnings) | NO
