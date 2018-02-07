@@ -1,3 +1,5 @@
+Generated with a dirty script - https://github.com/martincox/scriptz/blob/master/deps.sh
+
 repo,current-tag,rebar3-tag,commits_diverge
 
 deps/basho_stats: 1.0.3, 1.0.4-2-g6ae0dc4, 11
