@@ -5,6 +5,8 @@
 + Need to pull a spec together so we're working consistently.
 + No requirement to maintain backwards compatibility. Although existing efforts have done.
 
+ref: [Divergence Between Branches](https://github.com/basho/riak/wiki/rebar3-vs-develop-2.2-divergence)
+
 REPO | NODE_POS | EXISTING_BRANCH | ASSIGNED | NEW_BRANCH | COMPLETE
 -- | -- | -- | -- | -- | --
 basho_stats | 0 | rebar3 |   | develop-3.0 | [ ]
