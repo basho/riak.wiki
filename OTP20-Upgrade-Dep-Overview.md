@@ -1,3 +1,9 @@
++ Create a develop-3.0 branch cut from develop-2.2
++ For deps with existing rebar3 branch, inspect the diff and cherry-pick commits, if possible.
++ Start with the edge nodes (0) and work our way back in the dep graph, so we don't run into issues with compiling.
++ @ mention / assign yourself against the dep before starting work on it.
++ Need to pull a spec together so we're working consistently.
++ No requirement to maintain backwards compatibility. Although existing efforts have done.
 
 REPO | NODE_POS | EXISTING_BRANCH | ASSIGNED | NEW_BRANCH | COMPLETE
 -- | -- | -- | -- | -- | --
