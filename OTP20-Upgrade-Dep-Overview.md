@@ -11,9 +11,9 @@ REPO | NODE | BRANCH | ASSIGNED | NEW_BRANCH | COMPLETE | NOTES
 -- | -- | -- | -- | -- | -- | --
 basho_stats | 0 | rebar3 |   | develop-3.0 | [ ]
 bear | 0 | rebar3 | @vagabond | develop-3.0 | [ ] | use upstream
-canola | 0 | rebar3 | @vagabond  | develop-3.0 | [ ]
+canola | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 cluster_info | 0 | rebar3 |   | develop-3.0 | [ ]
-ebloom | 0 |   | @vagabond  | develop-3.0 | [ ]
+ebloom | 0 |   | @vagabond  | develop-3.0 | [*]
 edown | 0 | rebar3 |   | develop-3.0 | [ ]
 eleveldb | 0 | rebar3 |   | develop-3.0 | [ ]
 eper | 0 |   |   | develop-3.0 | [ ]
@@ -30,7 +30,7 @@ meck | 0 | rebar3 | @martincox  | develop-3.0 | [ ]
 mochiweb | 0 |   |   | develop-3.0 | [ ]
 neotama | 0 | rebar3 | @martincox | develop-3.0 | [ ]
 node_package | 0 |   | @vagabond  | develop-3.0 | [ ]
-pbkdf2 | 0 | rebar3 | @vagabond  | develop-3.0 | [ ]
+pbkdf2 | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 poolboy | 0 |   | @vagabond  | develop-3.0 | [ ] | merge with upstream
 proper | 0 |   |   | develop-3.0 | [ ]
 ranch | 0 |   |   | develop-3.0 | [ ] | use upstream
@@ -45,7 +45,7 @@ lager | 1 |   |  @vagabond | develop-3.0 | [ ] | use erlang-lager fork
 lager_syslog | 1 |   | @vagabond | develop-3.0 | [ ] | use erlang-lager fork
 parse_trans | 1 | rebar3 |   | develop-3.0 | [ ]
 protobuffs | 1 |   |   | develop-3.0 | [ ]
-riak_auth_mods | 1 |  | @vagabond  | develop-3.0 | [ ]
+riak_auth_mods | 1 |  | @vagabond  | develop-3.0 | [*]
 setup | 1 | rebar3 |   | develop-3.0 | [ ]
 sext | 1 | rebar3 |   | develop-3.0 | [ ]
 webmachine | 1 |   |   | develop-3.0 | [ ]
