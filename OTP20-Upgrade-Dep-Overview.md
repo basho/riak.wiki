@@ -10,7 +10,7 @@ ref: [Divergence Between Branches](https://github.com/basho/riak/wiki/rebar3-vs-
 REPO | NODE | BRANCH | ASSIGNED | NEW_BRANCH | COMPLETE | NOTES
 -- | -- | -- | -- | -- | -- | --
 basho_stats | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
-bear | 0 | rebar3 | @vagabond | develop-3.0 | [ ] | use upstream
+bear | 0 | rebar3 | @vagabond | develop-3.0 | [-] | use upstream
 canola | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 cluster_info | 0 | rebar3 |   | develop-3.0 | [ ]
 ebloom | 0 |   | @vagabond  | develop-3.0 | [*]
@@ -22,7 +22,7 @@ erlydtl | 0 |   |   | develop-3.0 | [ ]
 eunit_formatters | 0 |   |   | develop-3.0 | [ ]
 fuse | 0 |   |   | develop-3.0 | [ ]
 getopt | 0 | rebar3 | @martincox | develop-3.0 | [ ]
-goldrush | 0 | rebar3 | @vagabond  | develop-3.0 | [ ] | use upstream
+goldrush | 0 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
 hamcrest | 0 | rebar3 |   | develop-3.0 | [ ]
 ibrowse | 0 |   |   | develop-3.0 | [ ]
 kvc | 0 |   | @vagabond  | develop-3.0 | [ ] | use upstream
@@ -31,18 +31,18 @@ mochiweb | 0 |   |   | develop-3.0 | [ ]
 neotama | 0 | rebar3 | @martincox | develop-3.0 | [ ]
 node_package | 0 |   | @vagabond  | develop-3.0 | [ ]
 pbkdf2 | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
-poolboy | 0 |   | @vagabond  | develop-3.0 | [ ] | merge with upstream
+poolboy | 0 |   | @vagabond  | develop-3.0 | [-] | merge with upstream
 proper | 0 |   |   | develop-3.0 | [ ]
 ranch | 0 |   |   | develop-3.0 | [ ] | use upstream
-rebar_lock_deps_plugin | 0 |   | @vagabond  | develop-3.0 | [ ] | provided by rebar3
+rebar_lock_deps_plugin | 0 |   | @vagabond  | develop-3.0 | [-] | provided by rebar3
 riak_dt | 0 |   |   | develop-3.0 | [ ]
 sidejob | 0 |   | @vagabond  | develop-3.0 | [*]
 stdlib2 | 0 |   |   | develop-3.0 | [ ]
-syslog | 0 |   | @vagabond  | develop-3.0 | [ ] | use upstream
-folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [ ]
+syslog | 0 |   | @vagabond  | develop-3.0 | [-] | use upstream
+folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [-] use upstream
 hyper | 1 | basho |   | develop-3.0 | [ ]
-lager | 1 |   |  @vagabond | develop-3.0 | [ ] | use erlang-lager fork
-lager_syslog | 1 |   | @vagabond | develop-3.0 | [ ] | use erlang-lager fork
+lager | 1 |   |  @vagabond | develop-3.0 | [-] | use erlang-lager fork
+lager_syslog | 1 |   | @vagabond | develop-3.0 | [-] | use erlang-lager fork
 parse_trans | 1 | rebar3 |   | develop-3.0 | [ ]
 protobuffs | 1 |   |   | develop-3.0 | [ ]
 riak_auth_mods | 1 |  | @vagabond  | develop-3.0 | [*]
@@ -50,7 +50,7 @@ setup | 1 | rebar3 |   | develop-3.0 | [ ]
 sext | 1 | rebar3 |   | develop-3.0 | [ ]
 webmachine | 1 |   |   | develop-3.0 | [ ]
 cuttlefish | 2 | rebar3 |  @martincox | develop-3.0 | [ ]
-exometer_core | 2 | rebar3 |   | develop-3.0 | [ ]
+exometer_core | 2 | rebar3 | @vagabond  | develop-3.0 | [-] use upstream
 merge_index | 2 |   |   | develop-3.0 | [ ]
 riak_ensemble | 2 | rebar3 | @vagabond  | develop-3.0 | [P] | dialyzer fails, copied in files from riak_test
 riak_pb | 2 |   |   | develop-3.0 | [ ]
@@ -60,7 +60,7 @@ clique | 3 | rebar3 | @vagabond  | develop-3.0 | [P] | depends on 'rebar3' branc
 riak_repl_pb_api | 3 |   | @vagabond | develop-3.0 | [ ]
 riak_sysmon | 3 | rebar3 | @vagabond  | develop-3.0 | [*]
 riakc | 3 |   |   | develop-3.0 | [ ]
-riak_core | 4 | rebar3 | @vagabond  | develop-3.0 | [ ]
+riak_core | 4 | rebar3 | @vagabond  | develop-3.0 | [P]
 riak_api | 5 |   |   | develop-3.0 | [ ]
 riak_control | 5 |   |   | develop-3.0 | [ ]
 riak_pipe | 5 |   |   | develop-3.0 | [ ]
