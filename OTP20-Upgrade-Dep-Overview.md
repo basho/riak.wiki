@@ -9,7 +9,7 @@ ref: [Divergence Between Branches](https://github.com/basho/riak/wiki/rebar3-vs-
 
 REPO | NODE | BRANCH | ASSIGNED | NEW_BRANCH | COMPLETE | NOTES
 -- | -- | -- | -- | -- | -- | --
-basho_stats | 0 | rebar3 | @vagabond  | develop-3.0 | [ ]
+basho_stats | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 bear | 0 | rebar3 | @vagabond | develop-3.0 | [ ] | use upstream
 canola | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 cluster_info | 0 | rebar3 |   | develop-3.0 | [ ]
