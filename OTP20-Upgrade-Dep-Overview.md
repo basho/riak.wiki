@@ -9,7 +9,7 @@ ref: [Divergence Between Branches](https://github.com/basho/riak/wiki/rebar3-vs-
 
 REPO | NODE | BRANCH | ASSIGNED | NEW_BRANCH | COMPLETE | NOTES
 -- | -- | -- | -- | -- | -- | --
-basho_stats | 0 | rebar3 |   | develop-3.0 | [ ]
+basho_stats | 0 | rebar3 | @vagabond  | develop-3.0 | [ ]
 bear | 0 | rebar3 | @vagabond | develop-3.0 | [ ] | use upstream
 canola | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 cluster_info | 0 | rebar3 |   | develop-3.0 | [ ]
@@ -58,7 +58,7 @@ riaknostic | 2 |   |   | develop-3.0 | [ ]
 bitcask | 3 |   | @martincox | develop-3.0 | [ ]
 clique | 3 | rebar3 | @vagabond  | develop-3.0 | [P] | depends on 'rebar3' branch of cuttlefish
 riak_repl_pb_api | 3 |   | @vagabond | develop-3.0 | [ ]
-riak_sysmon | 3 | rebar3 | @vagabond  | develop-3.0 | [ ]
+riak_sysmon | 3 | rebar3 | @vagabond  | develop-3.0 | [*]
 riakc | 3 |   |   | develop-3.0 | [ ]
 riak_core | 4 | rebar3 | @vagabond  | develop-3.0 | [ ]
 riak_api | 5 |   |   | develop-3.0 | [ ]
