@@ -12,9 +12,9 @@ REPO | NODE | BRANCH | ASSIGNED | NEW_BRANCH | COMPLETE | NOTES
 basho_stats | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 bear | 0 | rebar3 | @vagabond | develop-3.0 | [-] | use upstream
 canola | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
-cluster_info | 0 | rebar3 |   | develop-3.0 | [ ]
+cluster_info | 0 | rebar3 | @martincox | develop-3.0 | [*]
 ebloom | 0 |   | @vagabond  | develop-3.0 | [*]
-edown | 0 | rebar3 |   | develop-3.0 | [ ]
+edown | 0 | rebar3 | @martincox | develop-3.0 | [*]
 eleveldb | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 eper | 0 |   |   | develop-3.0 | [ ]
 erlang_js | 0 |   |   | develop-3.0 | [ ]
