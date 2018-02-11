@@ -48,7 +48,7 @@ protobuffs | 1 |   |   | develop-3.0 | [ ]
 riak_auth_mods | 1 |  | @vagabond  | develop-3.0 | [*]
 setup | 1 | rebar3 |   | develop-3.0 | [ ]
 sext | 1 | rebar3 |   | develop-3.0 | [ ]
-webmachine | 1 |   |   | develop-3.0 | [ ]
+webmachine | 1 |   | @vagabond | develop-3.0 | [-] | use upstream
 cuttlefish | 2 | rebar3 |  @martincox | develop-3.0 | [ ]
 exometer_core | 2 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
 merge_index | 2 |   |   | develop-3.0 | [ ]
