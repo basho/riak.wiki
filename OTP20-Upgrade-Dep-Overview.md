@@ -21,7 +21,7 @@ erlang_js | 0 |   |   | develop-3.0 | [ ]
 erlydtl | 0 |   |   | develop-3.0 | [ ]
 eunit_formatters | 0 |   |   | develop-3.0 | [ ]
 fuse | 0 |   |   | develop-3.0 | [ ]
-getopt | 0 | rebar3 | @martincox | develop-3.0 | [ ]
+getopt | 0 | rebar3 | @martincox | develop-3.0 | [*]
 goldrush | 0 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
 hamcrest | 0 | rebar3 |   | develop-3.0 | [ ]
 ibrowse | 0 |   |   | develop-3.0 | [ ]
