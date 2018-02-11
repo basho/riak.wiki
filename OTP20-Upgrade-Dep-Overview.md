@@ -39,7 +39,7 @@ riak_dt | 0 |   |   | develop-3.0 | [ ]
 sidejob | 0 |   | @vagabond  | develop-3.0 | [*]
 stdlib2 | 0 |   |   | develop-3.0 | [ ]
 syslog | 0 |   | @vagabond  | develop-3.0 | [-] | use upstream
-folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [-] use upstream
+folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
 hyper | 1 | basho |   | develop-3.0 | [ ]
 lager | 1 |   |  @vagabond | develop-3.0 | [-] | use erlang-lager fork
 lager_syslog | 1 |   | @vagabond | develop-3.0 | [-] | use erlang-lager fork
@@ -50,7 +50,7 @@ setup | 1 | rebar3 |   | develop-3.0 | [ ]
 sext | 1 | rebar3 |   | develop-3.0 | [ ]
 webmachine | 1 |   |   | develop-3.0 | [ ]
 cuttlefish | 2 | rebar3 |  @martincox | develop-3.0 | [ ]
-exometer_core | 2 | rebar3 | @vagabond  | develop-3.0 | [-] use upstream
+exometer_core | 2 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
 merge_index | 2 |   |   | develop-3.0 | [ ]
 riak_ensemble | 2 | rebar3 | @vagabond  | develop-3.0 | [P] | dialyzer fails, copied in files from riak_test
 riak_pb | 2 |   |   | develop-3.0 | [ ]
@@ -63,7 +63,7 @@ riakc | 3 |   |   | develop-3.0 | [ ]
 riak_core | 4 | rebar3 | @vagabond  | develop-3.0 | [P]
 riak_api | 5 |   |   | develop-3.0 | [ ]
 riak_control | 5 |   |   | develop-3.0 | [ ]
-riak_pipe | 5 |   |   | develop-3.0 | [ ]
+riak_pipe | 5 |   | @vagabond | develop-3.0 | [ ]
 riak_kv | 6 |   |   | develop-3.0 | [ ]
 riak_repl | 7 |  | @vagabond  | develop-3.0 | [ ]
 riak_search | 7 |   |   | develop-3.0 | [ ]
