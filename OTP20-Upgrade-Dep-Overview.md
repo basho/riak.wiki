@@ -55,7 +55,7 @@ merge_index | 2 |   |   | develop-3.0 | [ ]
 riak_ensemble | 2 | rebar3 | @vagabond  | develop-3.0 | [P] | dialyzer fails, copied in files from riak_test
 riak_pb | 2 |   |   | develop-3.0 | [ ]
 riaknostic | 2 |   |   | develop-3.0 | [ ]
-bitcask | 3 |   | @martincox | develop-3.0 | [ ]
+bitcask | 3 |   | @vagabond | develop-3.0 | [P] | depends on 'rebar3' branch of cuttlefish, dialyzer not clean
 clique | 3 | rebar3 | @vagabond  | develop-3.0 | [P] | depends on 'rebar3' branch of cuttlefish
 riak_repl_pb_api | 3 |   | @vagabond | develop-3.0 | [ ]
 riak_sysmon | 3 | rebar3 | @vagabond  | develop-3.0 | [*]
@@ -70,3 +70,7 @@ riak_search | 7 |   |   | develop-3.0 | [ ]
 yokozuna | 7 |   |   | develop-3.0 | [ ]
 riak | 8 |   |   | develop-3.0 | [ ]
 
+Key:
+* `-` - No longer needed or use upstream
+* `*` - Done
+* `P` - Partial port
