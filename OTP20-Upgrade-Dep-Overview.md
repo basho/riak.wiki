@@ -40,7 +40,7 @@ sidejob | 0 |   | @vagabond  | develop-3.0 | [*]
 stdlib2 | 0 |   |   | develop-3.0 | [ ]
 syslog | 0 |   | @vagabond  | develop-3.0 | [-] | use upstream
 folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
-hyper | 1 | basho | @vagabond | develop-3.0 | [ ]
+hyper | 1 | basho | @vagabond | develop-3.0 | [P] | one unit test fails, dialyzer
 lager | 1 |   |  @vagabond | develop-3.0 | [-] | use erlang-lager fork
 lager_syslog | 1 |   | @vagabond | develop-3.0 | [-] | use erlang-lager fork
 parse_trans | 1 | rebar3 |   | develop-3.0 | [ ]
