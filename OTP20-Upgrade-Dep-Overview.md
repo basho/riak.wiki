@@ -40,7 +40,7 @@ sidejob | 0 |   | @vagabond  | develop-3.0 | [*]
 stdlib2 | 0 |   |   | develop-3.0 | [ ]
 syslog | 0 |   | @vagabond  | develop-3.0 | [-] | use upstream
 folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
-hyper | 1 | basho |   | develop-3.0 | [ ]
+hyper | 1 | basho | @vagabond | develop-3.0 | [ ]
 lager | 1 |   |  @vagabond | develop-3.0 | [-] | use erlang-lager fork
 lager_syslog | 1 |   | @vagabond | develop-3.0 | [-] | use erlang-lager fork
 parse_trans | 1 | rebar3 |   | develop-3.0 | [ ]
@@ -61,10 +61,10 @@ riak_repl_pb_api | 3 |   | @vagabond | develop-3.0 | [ ]
 riak_sysmon | 3 | rebar3 | @vagabond  | develop-3.0 | [*]
 riakc | 3 |   |   | develop-3.0 | [ ]
 riak_core | 4 | rebar3 | @vagabond  | develop-3.0 | [P]
-riak_api | 5 |   |   | develop-3.0 | [ ]
+riak_api | 5 |   | @vagabond | develop-3.0 | [P] | gen_fsm warnings
 riak_control | 5 |   |   | develop-3.0 | [ ]
 riak_pipe | 5 |   | @vagabond | develop-3.0 | [P]
-riak_kv | 6 |   |   | develop-3.0 | [ ]
+riak_kv | 6 |   | @vagabond | develop-3.0 | [ ]
 riak_repl | 7 |  | @vagabond  | develop-3.0 | [ ]
 riak_search | 7 |   |   | develop-3.0 | [ ]
 yokozuna | 7 |   |   | develop-3.0 | [ ]
