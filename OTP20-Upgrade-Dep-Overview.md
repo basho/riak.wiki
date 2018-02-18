@@ -16,10 +16,10 @@ cluster_info | 0 | rebar3 | @martincox | develop-3.0 | [*]
 ebloom | 0 |   | @vagabond  | develop-3.0 | [*]
 edown | 0 | rebar3 | @martincox | develop-3.0 | [*]
 eleveldb | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
-eper | 0 |   | @martincox | develop-3.0 | [*]
+eper | 0 |   | @martincox | develop-3.0 | [*] | use upstream?
 erlang_js | 0 |   |   | develop-3.0 | [ ]
 erlydtl | 0 |   | @nickkeers | develop-3.0 | [ ]
-eunit_formatters | 0 |   |   | develop-3.0 | [ ]
+eunit_formatters | 0 |   |   | develop-3.0 | [-] | use upstream
 fuse | 0 |   |   | develop-3.0 | [ ]
 getopt | 0 | rebar3 | @martincox | develop-3.0 | [*]
 goldrush | 0 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
@@ -37,7 +37,7 @@ ranch | 0 |   |   | develop-3.0 | [ ] | use upstream
 rebar_lock_deps_plugin | 0 |   | @vagabond  | develop-3.0 | [-] | provided by rebar3
 riak_dt | 0 |   | @vagabond | develop-3.0 | [P] | dialyzer needs work
 sidejob | 0 |   | @vagabond  | develop-3.0 | [*]
-stdlib2 | 0 |   |   | develop-3.0 | [ ]
+stdlib2 | 0 |   |   | develop-3.0 | [-]
 syslog | 0 |   | @vagabond  | develop-3.0 | [-] | use upstream
 folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
 hyper | 1 | basho | @vagabond | develop-3.0 | [P] | one unit test fails, dialyzer
@@ -64,7 +64,7 @@ riak_core | 4 | rebar3 | @vagabond  | develop-3.0 | [P]
 riak_api | 5 |   | @vagabond | develop-3.0 | [P] | gen_fsm warnings
 riak_control | 5 |   |   | develop-3.0 | [ ]
 riak_pipe | 5 |   | @vagabond | develop-3.0 | [P]
-riak_kv | 6 |   | @vagabond | develop-3.0 | [ ]
+riak_kv | 6 |   | @vagabond | develop-3.0 | [P] | eqc/xref/dialyzer need work
 riak_repl | 7 |  | @vagabond  | develop-3.0 | [ ]
 riak_search | 7 |   |   | develop-3.0 | [ ]
 yokozuna | 7 |   |   | develop-3.0 | [ ]
