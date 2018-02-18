@@ -53,7 +53,7 @@ cuttlefish | 2 | rebar3 |  @martincox | develop-3.0 | [ ]
 exometer_core | 2 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
 merge_index | 2 |   |   | develop-3.0 | [ ]
 riak_ensemble | 2 | rebar3 | @vagabond  | develop-3.0 | [P] | dialyzer fails, copied in files from riak_test
-riak_pb | 2 |   |   | develop-3.0 | [ ]
+riak_pb | 2 |   | @vagabond | develop-3.0 | [P] | dialyzer isn't clean & I had to make a rebar3 plugin that's currently hosted under my own GH account
 riaknostic | 2 |   |   | develop-3.0 | [ ]
 bitcask | 3 |   | @vagabond | develop-3.0 | [P] | depends on 'rebar3' branch of cuttlefish, dialyzer not clean
 clique | 3 | rebar3 | @vagabond  | develop-3.0 | [P] | depends on 'rebar3' branch of cuttlefish
