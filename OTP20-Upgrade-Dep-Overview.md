@@ -18,7 +18,7 @@ edown | 0 | rebar3 | @martincox | develop-3.0 | [*]
 eleveldb | 0 | rebar3 | @vagabond  | develop-3.0 | [*]
 eper | 0 |   | @martincox | develop-3.0 | [*] | use upstream?
 erlang_js | 0 |   |   | develop-3.0 | [ ]
-erlydtl | 0 |   | @nickkeers | develop-3.0 | [ ]
+erlydtl | 0 |   | @nickkeers | develop-3.0 | [P]
 eunit_formatters | 0 |   |   | develop-3.0 | [-] | use upstream
 fuse | 0 |   |   | develop-3.0 | [ ]
 getopt | 0 | rebar3 | @martincox | develop-3.0 | [*]
