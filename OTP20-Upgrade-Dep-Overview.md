@@ -36,7 +36,7 @@ proper | 0 |   |   | develop-3.0 | [ ]
 ranch | 0 |   |   | develop-3.0 | [ ] | use upstream
 rebar_lock_deps_plugin | 0 |   | @vagabond  | develop-3.0 | [-] | provided by rebar3
 riak_dt | 0 |   | @vagabond | develop-3.0 | [P] | dialyzer needs work
-sidejob | 0 |   | @vagabond  | develop-3.0 | [*]
+sidejob | 0 |   | @vagabond  | develop-3.0 | [*] | QuickCheck tests fail due to known race
 stdlib2 | 0 |   |   | develop-3.0 | [-]
 syslog | 0 |   | @vagabond  | develop-3.0 | [-] | use upstream
 folsom | 1 | rebar3 | @vagabond  | develop-3.0 | [-] | use upstream
