@@ -1,3 +1,9 @@
+Going forward, to track activity on the OTP20 upgrade - please check [this page](https://github.com/martinsumner/riak_testing_notes/blob/master/Release%203.0%20-%20%20Task%20Countdown.md).
+
+Notes below are superseded by the above page.
+
+....
+
 + Create a develop-3.0 branch cut from develop-2.2
 + For deps with existing rebar3 branch, inspect the diff and cherry-pick commits, if possible.
 + Start with the edge nodes (0) and work our way back in the dep graph, so we don't run into issues with compiling.
