@@ -1,6 +1,6 @@
 Going forward, to track activity on the OTP20 upgrade - please check [this page](https://github.com/martinsumner/riak_testing_notes/blob/master/Release%203.0%20-%20%20Task%20Countdown.md).
 
-Notes below are superseded by the above page.
+Notes below are superseded by the above page.  The notes column is still relevant and will be copied across in due course.
 
 ....
 
